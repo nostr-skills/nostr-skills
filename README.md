@@ -10,6 +10,7 @@ LLM skills for the Nostr ecosystem. Grounded in working code, not theory.
 | [skills/relays.md](skills/relays.md) | Relays — WebSocket wire protocol, filters, the outbox model (NIP-65) |
 | [skills/did-nostr.md](skills/did-nostr.md) | did:nostr — W3C DIDs from Nostr keys |
 | [skills/nip98.md](skills/nip98.md) | NIP-98 — stateless HTTP auth with a signed event |
+| [skills/nostr-social.md](skills/nostr-social.md) | Nostr Social — identity directory and did:nostr resolution |
 | [skills/nostr-finance.md](skills/nostr-finance.md) | Nostr Finance — native Bitcoin payments, zaps, NWC |
 
 ## Install
