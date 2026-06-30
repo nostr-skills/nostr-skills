@@ -1,0 +1,25 @@
+{
+  "name": "nostrskills",
+  "version": "0.0.1",
+  "description": "LLM skills for the Nostr ecosystem",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [
+    "nostr",
+    "skills",
+    "llm",
+    "nip98",
+    "did-nostr",
+    "bitcoin"
+  ],
+  "author": "Melvin Carvalho",
+  "license": "AGPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nostr-skills/nostr-skills.git"
+  },
+  "homepage": "https://nostr-skills.github.io",
+  "bugs": {
+    "url": "https://github.com/nostr-skills/nostr-skills/issues"
+  }
+}
